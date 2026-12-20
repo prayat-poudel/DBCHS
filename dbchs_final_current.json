@@ -8,7 +8,7 @@
     "Kennel_Card_Memo_Date": "12/30/2025",
     "Sex": "Male",
     "Status": "On Shelter",
-    "Days_In_Custody": 365,
+    "Days_In_Custody": 366,
     "Dog_Attributes": "Playful, Quirky, Friendly, Active, Affectionate, Kids 13+",
     "Age_Months": 35,
     "Size_Group": "Medium (25-59)",
@@ -34,7 +34,7 @@
     "Relaxed_and_Mellow": 0,
     "Shy": 0,
     "Housebroken": 0,
-    "last_scraped_at": "2026-12-19T15:48:10Z"
+    "last_scraped_at": "2026-12-20T15:59:00Z"
   },
   {
     "Animal_ID": "DBCH-A-54335",
@@ -45,7 +45,7 @@
     "Kennel_Card_Memo_Date": "12/29/2025",
     "Sex": "Female",
     "Status": "In Training",
-    "Days_In_Custody": 365,
+    "Days_In_Custody": 366,
     "Dog_Attributes": "Active, Affectionate, Friendly, Playful, Quirky",
     "Age_Months": 19,
     "Size_Group": "Medium (25-59)",
@@ -71,7 +71,7 @@
     "Relaxed_and_Mellow": 0,
     "Shy": 0,
     "Housebroken": 0,
-    "last_scraped_at": "2026-12-19T15:48:10Z"
+    "last_scraped_at": "2026-12-20T15:59:00Z"
   },
   {
     "Animal_ID": "DBCH-A-54345",
@@ -82,7 +82,7 @@
     "Kennel_Card_Memo_Date": "01/09/2026",
     "Sex": "Female",
     "Status": "In Training",
-    "Days_In_Custody": 349,
+    "Days_In_Custody": 350,
     "Dog_Attributes": "Active, Friendly, Kids 13+, Playful",
     "Age_Months": 23,
     "Size_Group": "Medium (25-59)",
@@ -108,7 +108,7 @@
     "Relaxed_and_Mellow": 0,
     "Shy": 0,
     "Housebroken": 0,
-    "last_scraped_at": "2026-12-19T15:48:10Z"
+    "last_scraped_at": "2026-12-20T15:59:00Z"
   },
   {
     "Animal_ID": "DBCH-A-54369",
@@ -119,7 +119,7 @@
     "Kennel_Card_Memo_Date": "02/06/2026",
     "Sex": "Male",
     "Status": "In Training",
-    "Days_In_Custody": 321,
+    "Days_In_Custody": 322,
     "Dog_Attributes": "Active, Friendly, Playful, Quirky",
     "Age_Months": 61,
     "Size_Group": "Medium (25-59)",
@@ -145,7 +145,7 @@
     "Relaxed_and_Mellow": 0,
     "Shy": 0,
     "Housebroken": 0,
-    "last_scraped_at": "2026-12-19T15:48:10Z"
+    "last_scraped_at": "2026-12-20T15:59:00Z"
   },
   {
     "Animal_ID": "DBCH-A-54689",
@@ -156,7 +156,7 @@
     "Kennel_Card_Memo_Date": "08/05/2026",
     "Sex": "Male",
     "Status": "Available Foster",
-    "Days_In_Custody": 149,
+    "Days_In_Custody": 150,
     "Dog_Attributes": "No Cats",
     "Age_Months": 28,
     "Size_Group": "Large (60-99)",
@@ -182,18 +182,18 @@
     "Relaxed_and_Mellow": 0,
     "Shy": 0,
     "Housebroken": 0,
-    "last_scraped_at": "2026-12-19T15:48:10Z"
+    "last_scraped_at": "2026-12-20T15:59:00Z"
   },
   {
     "Animal_ID": "DBCH-A-54756",
     "Name": "Tyson",
     "Photo": "<img src='https://new-s3.shelterluv.com/profile-pictures/ed4ff1350ce34ef103e7442843836149/bd9d140cedc59f2d9374d3ffea3de3e9.jpeg' height='100'></img>",
     "Image_URL": "https://new-s3.shelterluv.com/profile-pictures/ed4ff1350ce34ef103e7442843836149/bd9d140cedc59f2d9374d3ffea3de3e9.jpeg",
-    "Kennel_Card_Website_Memo": "",
-    "Kennel_Card_Memo_Date": "",
+    "Kennel_Card_Website_Memo": "Meet Tyson, a roughly 2-year-old, 50-pound big-headed love bug who’s ready for a fresh start after coming in as an owner surrender. He’s got the kind of blockhead noggin practically begging for two-handed scratches and a spot right next to you on the couch. Transitions can be a lot on a dog, so he’s looking for a patient, steady home where he can decompress, feel safe, and show off his softer side. If you’ve got room in your heart—and a sturdy sofa—for a loyal new best friend, ask to meet Tyson.",
+    "Kennel_Card_Memo_Date": "12/19/2026",
     "Sex": "Male",
     "Status": "On Shelter",
-    "Days_In_Custody": 13,
+    "Days_In_Custody": 14,
     "Dog_Attributes": "",
     "Age_Months": 27,
     "Size_Group": "Medium (25-59)",
@@ -219,7 +219,7 @@
     "Relaxed_and_Mellow": 0,
     "Shy": 0,
     "Housebroken": 0,
-    "last_scraped_at": "2026-12-19T15:48:10Z"
+    "last_scraped_at": "2026-12-20T15:59:00Z"
   },
   {
     "Animal_ID": "DBCH-A-54784",
@@ -230,7 +230,7 @@
     "Kennel_Card_Memo_Date": "10/10/2026",
     "Sex": "Female",
     "Status": "On Shelter",
-    "Days_In_Custody": 17,
+    "Days_In_Custody": 18,
     "Dog_Attributes": "",
     "Age_Months": 26,
     "Size_Group": "Medium (25-59)",
@@ -256,7 +256,7 @@
     "Relaxed_and_Mellow": 0,
     "Shy": 0,
     "Housebroken": 0,
-    "last_scraped_at": "2026-12-19T15:48:10Z"
+    "last_scraped_at": "2026-12-20T15:59:00Z"
   },
   {
     "Animal_ID": "DBCH-A-54813",
@@ -267,7 +267,7 @@
     "Kennel_Card_Memo_Date": "10/28/2026",
     "Sex": "Female",
     "Status": "On Shelter",
-    "Days_In_Custody": 75,
+    "Days_In_Custody": 76,
     "Dog_Attributes": "",
     "Age_Months": 38,
     "Size_Group": "Large (60-99)",
@@ -293,7 +293,7 @@
     "Relaxed_and_Mellow": 0,
     "Shy": 0,
     "Housebroken": 0,
-    "last_scraped_at": "2026-12-19T15:48:10Z"
+    "last_scraped_at": "2026-12-20T15:59:00Z"
   },
   {
     "Animal_ID": "DBCH-A-54822",
@@ -304,7 +304,7 @@
     "Kennel_Card_Memo_Date": "12/09/2026",
     "Sex": "Female",
     "Status": "On Shelter",
-    "Days_In_Custody": 67,
+    "Days_In_Custody": 68,
     "Dog_Attributes": "",
     "Age_Months": 10,
     "Size_Group": "Medium (25-59)",
@@ -330,7 +330,7 @@
     "Relaxed_and_Mellow": 0,
     "Shy": 0,
     "Housebroken": 0,
-    "last_scraped_at": "2026-12-19T15:48:10Z"
+    "last_scraped_at": "2026-12-20T15:59:00Z"
   },
   {
     "Animal_ID": "DBCH-A-54839",
@@ -341,7 +341,7 @@
     "Kennel_Card_Memo_Date": "11/12/2026",
     "Sex": "Female",
     "Status": "Available Foster",
-    "Days_In_Custody": 55,
+    "Days_In_Custody": 56,
     "Dog_Attributes": "",
     "Age_Months": 13,
     "Size_Group": "Medium (25-59)",
@@ -367,7 +367,7 @@
     "Relaxed_and_Mellow": 0,
     "Shy": 0,
     "Housebroken": 0,
-    "last_scraped_at": "2026-12-19T15:48:10Z"
+    "last_scraped_at": "2026-12-20T15:59:00Z"
   },
   {
     "Animal_ID": "DBCH-A-54862",
@@ -378,7 +378,7 @@
     "Kennel_Card_Memo_Date": "12/15/2026",
     "Sex": "Male",
     "Status": "On Shelter",
-    "Days_In_Custody": 43,
+    "Days_In_Custody": 44,
     "Dog_Attributes": "No Cats",
     "Age_Months": 18,
     "Size_Group": "Medium (25-59)",
@@ -404,7 +404,7 @@
     "Relaxed_and_Mellow": 0,
     "Shy": 0,
     "Housebroken": 0,
-    "last_scraped_at": "2026-12-19T15:48:10Z"
+    "last_scraped_at": "2026-12-20T15:59:00Z"
   },
   {
     "Animal_ID": "DBCH-A-54868",
@@ -415,7 +415,7 @@
     "Kennel_Card_Memo_Date": "",
     "Sex": "Male",
     "Status": "On Shelter",
-    "Days_In_Custody": 41,
+    "Days_In_Custody": 42,
     "Dog_Attributes": "No Cats",
     "Age_Months": 25,
     "Size_Group": "Large (60-99)",
@@ -441,7 +441,7 @@
     "Relaxed_and_Mellow": 0,
     "Shy": 0,
     "Housebroken": 0,
-    "last_scraped_at": "2026-12-19T15:48:10Z"
+    "last_scraped_at": "2026-12-20T15:59:00Z"
   },
   {
     "Animal_ID": "DBCH-A-54869",
@@ -452,7 +452,7 @@
     "Kennel_Card_Memo_Date": "12/15/2026",
     "Sex": "Male",
     "Status": "Available Foster",
-    "Days_In_Custody": 38,
+    "Days_In_Custody": 39,
     "Dog_Attributes": "",
     "Age_Months": 9,
     "Size_Group": "Medium (25-59)",
@@ -478,18 +478,18 @@
     "Relaxed_and_Mellow": 0,
     "Shy": 0,
     "Housebroken": 0,
-    "last_scraped_at": "2026-12-19T15:48:10Z"
+    "last_scraped_at": "2026-12-20T15:59:00Z"
   },
   {
     "Animal_ID": "DBCH-A-54901",
     "Name": "Bamm",
     "Photo": "<img src='https://new-s3.shelterluv.com/profile-pictures/fa027b2161f76c5caa250b5d528b7b14/0c112e2647191b3275839469b65c75bd.jpeg' height='100'></img>",
     "Image_URL": "https://new-s3.shelterluv.com/profile-pictures/fa027b2161f76c5caa250b5d528b7b14/0c112e2647191b3275839469b65c75bd.jpeg",
-    "Kennel_Card_Website_Memo": "",
-    "Kennel_Card_Memo_Date": "",
+    "Kennel_Card_Website_Memo": "Meet Bamm, a soulful, roughly 1-year-old hound mix with ears that could start a fan club and a singing voice you’ll hear from a mile away. Like any true hound, he’ll always follow his nose—even if it leads straight into a little trouble—so a fenced yard, good leash habits, and a sense of humor are a must. Currently a slender 42 lbs, Bamm still has some weight to gain, and the vet has approved him to bulk up in a cozy home rather than waiting it out in the kennel. If you’re ready for serenades, scent trails, and a front-row seat to his glow-up, come meet Bamm.",
+    "Kennel_Card_Memo_Date": "12/19/2026",
     "Sex": "Male",
     "Status": "On Shelter",
-    "Days_In_Custody": 22,
+    "Days_In_Custody": 23,
     "Dog_Attributes": "No Cats, Not Good with Cats",
     "Age_Months": 12,
     "Size_Group": "Medium (25-59)",
@@ -515,7 +515,7 @@
     "Relaxed_and_Mellow": 0,
     "Shy": 0,
     "Housebroken": 0,
-    "last_scraped_at": "2026-12-19T15:48:10Z"
+    "last_scraped_at": "2026-12-20T15:59:00Z"
   },
   {
     "Animal_ID": "DBCH-A-54926",
@@ -526,7 +526,7 @@
     "Kennel_Card_Memo_Date": "",
     "Sex": "Female",
     "Status": "Available Foster",
-    "Days_In_Custody": 10,
+    "Days_In_Custody": 11,
     "Dog_Attributes": "",
     "Age_Months": 24,
     "Size_Group": "Medium (25-59)",
@@ -552,6 +552,6 @@
     "Relaxed_and_Mellow": 0,
     "Shy": 0,
     "Housebroken": 0,
-    "last_scraped_at": "2026-12-19T15:48:10Z"
+    "last_scraped_at": "2026-12-20T15:59:00Z"
   }
 ]
