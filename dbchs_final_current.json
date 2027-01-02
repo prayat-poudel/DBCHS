@@ -8,7 +8,7 @@
     "Kennel_Card_Memo_Date": "",
     "Sex": "Female",
     "Status": "On Shelter",
-    "Days_In_Custody": 5,
+    "Days_In_Custody": 6,
     "Dog_Attributes": "Affectionate, Cuddly, Friendly, Housebroken, Good with Other Dogs, Playful, Good with Kids",
     "Age_Months": 48,
     "Size_Group": "Small (0-24)",
@@ -37,7 +37,7 @@
     "Relaxed_and_Mellow": 0,
     "Shy": 0,
     "Housebroken": 1,
-    "last_scraped_at": "2027-01-01T18:43:37Z"
+    "last_scraped_at": "2027-01-02T17:16:45Z"
   },
   {
     "Animal_ID": "DBCH-A-54334",
@@ -48,7 +48,7 @@
     "Kennel_Card_Memo_Date": "12/21/2026",
     "Sex": "Male",
     "Status": "On Shelter",
-    "Days_In_Custody": 378,
+    "Days_In_Custody": 379,
     "Dog_Attributes": "Playful, Quirky, Friendly, Active, Affectionate, Kids 13+",
     "Age_Months": 36,
     "Size_Group": "Medium (25-59)",
@@ -77,7 +77,7 @@
     "Relaxed_and_Mellow": 0,
     "Shy": 0,
     "Housebroken": 0,
-    "last_scraped_at": "2027-01-01T18:43:37Z"
+    "last_scraped_at": "2027-01-02T17:16:45Z"
   },
   {
     "Animal_ID": "DBCH-A-54345",
@@ -88,7 +88,7 @@
     "Kennel_Card_Memo_Date": "01/09/2026",
     "Sex": "Female",
     "Status": "In Training",
-    "Days_In_Custody": 362,
+    "Days_In_Custody": 363,
     "Dog_Attributes": "Active, Friendly, Kids 13+, Playful",
     "Age_Months": 24,
     "Size_Group": "Medium (25-59)",
@@ -117,7 +117,7 @@
     "Relaxed_and_Mellow": 0,
     "Shy": 0,
     "Housebroken": 0,
-    "last_scraped_at": "2027-01-01T18:43:37Z"
+    "last_scraped_at": "2027-01-02T17:16:45Z"
   },
   {
     "Animal_ID": "DBCH-A-54756",
@@ -128,7 +128,7 @@
     "Kennel_Card_Memo_Date": "12/19/2026",
     "Sex": "Male",
     "Status": "On Shelter",
-    "Days_In_Custody": 26,
+    "Days_In_Custody": 27,
     "Dog_Attributes": "",
     "Age_Months": 27,
     "Size_Group": "Medium (25-59)",
@@ -157,7 +157,7 @@
     "Relaxed_and_Mellow": 0,
     "Shy": 0,
     "Housebroken": 0,
-    "last_scraped_at": "2027-01-01T18:43:37Z"
+    "last_scraped_at": "2027-01-02T17:16:45Z"
   },
   {
     "Animal_ID": "DBCH-A-54813",
@@ -168,7 +168,7 @@
     "Kennel_Card_Memo_Date": "10/28/2026",
     "Sex": "Female",
     "Status": "On Shelter",
-    "Days_In_Custody": 88,
+    "Days_In_Custody": 89,
     "Dog_Attributes": "",
     "Age_Months": 38,
     "Size_Group": "Large (60-99)",
@@ -197,7 +197,7 @@
     "Relaxed_and_Mellow": 0,
     "Shy": 0,
     "Housebroken": 0,
-    "last_scraped_at": "2027-01-01T18:43:37Z"
+    "last_scraped_at": "2027-01-02T17:16:45Z"
   },
   {
     "Animal_ID": "DBCH-A-54822",
@@ -208,7 +208,7 @@
     "Kennel_Card_Memo_Date": "12/09/2026",
     "Sex": "Female",
     "Status": "On Shelter",
-    "Days_In_Custody": 80,
+    "Days_In_Custody": 81,
     "Dog_Attributes": "",
     "Age_Months": 10,
     "Size_Group": "Medium (25-59)",
@@ -237,7 +237,7 @@
     "Relaxed_and_Mellow": 0,
     "Shy": 0,
     "Housebroken": 0,
-    "last_scraped_at": "2027-01-01T18:43:37Z"
+    "last_scraped_at": "2027-01-02T17:16:45Z"
   },
   {
     "Animal_ID": "DBCH-A-54839",
@@ -248,7 +248,7 @@
     "Kennel_Card_Memo_Date": "11/12/2026",
     "Sex": "Female",
     "Status": "Available Foster",
-    "Days_In_Custody": 68,
+    "Days_In_Custody": 69,
     "Dog_Attributes": "",
     "Age_Months": 14,
     "Size_Group": "Medium (25-59)",
@@ -277,7 +277,7 @@
     "Relaxed_and_Mellow": 0,
     "Shy": 0,
     "Housebroken": 0,
-    "last_scraped_at": "2027-01-01T18:43:37Z"
+    "last_scraped_at": "2027-01-02T17:16:45Z"
   },
   {
     "Animal_ID": "DBCH-A-54852",
@@ -288,7 +288,7 @@
     "Kennel_Card_Memo_Date": "12/09/2026",
     "Sex": "Female",
     "Status": "On Shelter",
-    "Days_In_Custody": 58,
+    "Days_In_Custody": 59,
     "Dog_Attributes": "",
     "Age_Months": 25,
     "Size_Group": "Medium (25-59)",
@@ -317,7 +317,7 @@
     "Relaxed_and_Mellow": 0,
     "Shy": 0,
     "Housebroken": 0,
-    "last_scraped_at": "2027-01-01T18:43:37Z"
+    "last_scraped_at": "2027-01-02T17:16:45Z"
   },
   {
     "Animal_ID": "DBCH-A-54854",
@@ -328,7 +328,7 @@
     "Kennel_Card_Memo_Date": "12/15/2026",
     "Sex": "Female",
     "Status": "On Shelter",
-    "Days_In_Custody": 58,
+    "Days_In_Custody": 59,
     "Dog_Attributes": "",
     "Age_Months": 7,
     "Size_Group": "Medium (25-59)",
@@ -357,7 +357,7 @@
     "Relaxed_and_Mellow": 0,
     "Shy": 0,
     "Housebroken": 0,
-    "last_scraped_at": "2027-01-01T18:43:37Z"
+    "last_scraped_at": "2027-01-02T17:16:45Z"
   },
   {
     "Animal_ID": "DBCH-A-54855",
@@ -368,7 +368,7 @@
     "Kennel_Card_Memo_Date": "12/29/2026",
     "Sex": "Female",
     "Status": "On Shelter",
-    "Days_In_Custody": 58,
+    "Days_In_Custody": 59,
     "Dog_Attributes": "",
     "Age_Months": 7,
     "Size_Group": "Medium (25-59)",
@@ -397,7 +397,7 @@
     "Relaxed_and_Mellow": 0,
     "Shy": 0,
     "Housebroken": 0,
-    "last_scraped_at": "2027-01-01T18:43:37Z"
+    "last_scraped_at": "2027-01-02T17:16:45Z"
   },
   {
     "Animal_ID": "DBCH-A-54862",
@@ -408,7 +408,7 @@
     "Kennel_Card_Memo_Date": "12/15/2026",
     "Sex": "Male",
     "Status": "On Shelter",
-    "Days_In_Custody": 56,
+    "Days_In_Custody": 57,
     "Dog_Attributes": "No Cats",
     "Age_Months": 18,
     "Size_Group": "Medium (25-59)",
@@ -437,7 +437,7 @@
     "Relaxed_and_Mellow": 0,
     "Shy": 0,
     "Housebroken": 0,
-    "last_scraped_at": "2027-01-01T18:43:37Z"
+    "last_scraped_at": "2027-01-02T17:16:45Z"
   },
   {
     "Animal_ID": "DBCH-A-54868",
@@ -448,7 +448,7 @@
     "Kennel_Card_Memo_Date": "12/29/2026",
     "Sex": "Male",
     "Status": "On Shelter",
-    "Days_In_Custody": 54,
+    "Days_In_Custody": 55,
     "Dog_Attributes": "No Cats",
     "Age_Months": 25,
     "Size_Group": "Large (60-99)",
@@ -477,7 +477,7 @@
     "Relaxed_and_Mellow": 0,
     "Shy": 0,
     "Housebroken": 0,
-    "last_scraped_at": "2027-01-01T18:43:37Z"
+    "last_scraped_at": "2027-01-02T17:16:45Z"
   },
   {
     "Animal_ID": "DBCH-A-54869",
@@ -488,7 +488,7 @@
     "Kennel_Card_Memo_Date": "12/15/2026",
     "Sex": "Male",
     "Status": "Available Foster",
-    "Days_In_Custody": 51,
+    "Days_In_Custody": 52,
     "Dog_Attributes": "",
     "Age_Months": 9,
     "Size_Group": "Medium (25-59)",
@@ -517,7 +517,7 @@
     "Relaxed_and_Mellow": 0,
     "Shy": 0,
     "Housebroken": 0,
-    "last_scraped_at": "2027-01-01T18:43:37Z"
+    "last_scraped_at": "2027-01-02T17:16:45Z"
   },
   {
     "Animal_ID": "DBCH-A-54901",
@@ -528,7 +528,7 @@
     "Kennel_Card_Memo_Date": "12/29/2026",
     "Sex": "Male",
     "Status": "On Shelter",
-    "Days_In_Custody": 35,
+    "Days_In_Custody": 36,
     "Dog_Attributes": "No Cats, Not Good with Cats, Independent, No chickens",
     "Age_Months": 13,
     "Size_Group": "Medium (25-59)",
@@ -557,7 +557,7 @@
     "Relaxed_and_Mellow": 0,
     "Shy": 0,
     "Housebroken": 0,
-    "last_scraped_at": "2027-01-01T18:43:37Z"
+    "last_scraped_at": "2027-01-02T17:16:45Z"
   },
   {
     "Animal_ID": "DBCH-A-54941",
@@ -568,7 +568,7 @@
     "Kennel_Card_Memo_Date": "12/29/2026",
     "Sex": "Male",
     "Status": "On Shelter",
-    "Days_In_Custody": 12,
+    "Days_In_Custody": 13,
     "Dog_Attributes": "",
     "Age_Months": 12,
     "Size_Group": "Medium (25-59)",
@@ -597,6 +597,6 @@
     "Relaxed_and_Mellow": 0,
     "Shy": 0,
     "Housebroken": 0,
-    "last_scraped_at": "2027-01-01T18:43:37Z"
+    "last_scraped_at": "2027-01-02T17:16:45Z"
   }
 ]
